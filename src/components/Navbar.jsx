@@ -39,11 +39,9 @@ function Navbar() {
     { id: 6, text: "Contact" },
   ];
 
-  // Google Drive CV Links
-  const previewLink =
-    "https://drive.google.com/file/d/1mXnS-dNLi5DShw50UvgzyJ93ldOqgcMU/preview";
-  const downloadLink =
-    "https://drive.google.com/uc?export=download&id=1mXnS-dNLi5DShw50UvgzyJ93ldOqgcMU";
+  // Updated resume
+  const previewLink = "/Moksh-Bhardwaj-CV.pdf";
+  const downloadLink = "/Moksh-Bhardwaj-CV.pdf";
 
   return (
     <>

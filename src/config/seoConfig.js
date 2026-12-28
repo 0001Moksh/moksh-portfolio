@@ -4,13 +4,13 @@
 export const seoConfig = {
   // Base metadata
   baseUrl: "https://mokshbhardwaj.netlify.app",
-  siteName: "Moksh Bhardwaj | Generative AI & Full-Stack AI Engineer",
+  siteName: "Moksh Bhardwaj | Agentic AI & Generative AI Engineer",
   
   // Person/Author Schema
   author: {
     name: "Moksh Bhardwaj",
-    jobTitle: "Generative AI & Full-Stack AI Engineer",
-    description: "Building production-grade AI agents and scalable full-stack AI products with 3+ years of experience in LLM engineering, RAG systems, and end-to-end development.",
+    jobTitle: "Agentic AI & Generative AI Engineer",
+    description: "Building multi-agent systems, multimodal RAG pipelines, and production AI applications with Python, Azure AI, LangGraph, and modern full-stack development.",
     email: "mokshbhardwaj2333@gmail.com",
     sameAs: [
       "https://github.com/0001Moksh",
@@ -28,8 +28,8 @@ export const seoConfig = {
   // Pages with metadata
   pages: {
     home: {
-      title: "Moksh Bhardwaj | Generative AI & Full-Stack AI Engineer",
-      description: "Discover Moksh Bhardwaj's portfolio featuring AI agents, LLM applications, and full-stack AI products built for production use.",
+      title: "Moksh Bhardwaj | Agentic AI & Generative AI Engineer",
+      description: "Explore Moksh Bhardwaj's portfolio featuring multi-agent systems, enterprise RAG, voice AI, computer vision, and full-stack AI products.",
       keywords: [
         "Generative AI Engineer",
         "Full-Stack AI Engineer",
@@ -42,7 +42,7 @@ export const seoConfig = {
       ],
     },
     about: {
-      title: "About Moksh Bhardwaj | Generative AI & Full-Stack AI Engineer",
+      title: "About Moksh Bhardwaj | Agentic AI & Generative AI Engineer",
       description: "Learn about Moksh Bhardwaj's background, education, and mission to build LLM-powered products and scalable AI systems for real-world impact.",
       keywords: [
         "Moksh Bhardwaj background",
@@ -86,7 +86,7 @@ export const seoConfig = {
       ],
     },
     contact: {
-      title: "Contact Moksh Bhardwaj | Generative AI & Full-Stack AI Engineer",
+      title: "Contact Moksh Bhardwaj | Agentic AI & Generative AI Engineer",
       description: "Get in touch with Moksh Bhardwaj for project inquiries, collaborations, or discussions about AI agents, LLM systems, and full-stack AI products.",
       keywords: [
         "contact",
@@ -147,6 +147,8 @@ export const getPersonSchema = () => ({
     "Artificial Intelligence",
     "Machine Learning",
     "Generative AI",
+    "Agentic AI",
+    "Multi-Agent Systems",
     "Full Stack Development",
     "Web Development",
     "Python Programming",
@@ -155,8 +157,8 @@ export const getPersonSchema = () => ({
   ],
   alumniOf: {
     "@type": "EducationalOrganization",
-    name: "MDU University",
-    url: "https://mdurohtak.ac.in"
+    name: "DPG Institute of Technology and Management",
+    url: "https://dpgitm.ac.in"
   },
   givenName: "Moksh",
   familyName: "Bhardwaj",

@@ -93,6 +93,10 @@ function Skills() {
         { id: 19, name: "Function Calling", docUrl: "https://platform.openai.com/docs/guides/gpt/function-calling" },
         { id: 20, name: "Model Context Protocol (MCP)", docUrl: "https://learn.microsoft.com/en-us/azure/ai-services/" },
         { id: 21, name: "LLMOps", docUrl: "https://learn.microsoft.com/en-us/azure/ai-services/overview-llmops" },
+        { id: 55, name: "LangGraph", docUrl: "https://langchain-ai.github.io/langgraph/" },
+        { id: 56, name: "AutoGen", docUrl: "https://microsoft.github.io/autogen/" },
+        { id: 57, name: "LiteLLM", docUrl: "https://docs.litellm.ai/" },
+        { id: 58, name: "n8n Automation", docUrl: "https://docs.n8n.io/" },
       ],
     },
     {
@@ -128,6 +132,8 @@ function Skills() {
         { id: 40, name: "ChromaDB", docUrl: "https://www.trychroma.com/docs/" },
         { id: 41, name: "Pinecone", docUrl: "https://www.pinecone.io/docs/" },
         { id: 42, name: "NLP", docUrl: "https://www.nltk.org/" },
+        { id: 59, name: "Azure AI Search", docUrl: "https://learn.microsoft.com/en-us/azure/search/" },
+        { id: 60, name: "Azure Document Intelligence", docUrl: "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/" },
       ],
     },
     {
@@ -147,6 +153,11 @@ function Skills() {
         { id: 52, name: "CI/CD", docUrl: "https://www.redhat.com/en/topics/devops/what-is-ci-cd" },
         { id: 53, name: "Monitoring", docUrl: "https://learn.microsoft.com/en-us/azure/azure-monitor/overview" },
         { id: 54, name: "Tracing", docUrl: "https://opentelemetry.io/docs/" },
+        { id: 61, name: "Azure OpenAI", docUrl: "https://learn.microsoft.com/en-us/azure/ai-services/openai/" },
+        { id: 62, name: "Playwright", docUrl: "https://playwright.dev/docs/intro" },
+        { id: 63, name: "LDAP / Active Directory", docUrl: "https://learn.microsoft.com/en-us/windows-server/identity/" },
+        { id: 64, name: "OpenCV", docUrl: "https://docs.opencv.org/" },
+        { id: 65, name: "Redis / Celery", docUrl: "https://docs.celeryq.dev/" },
       ],
     },
   ];
@@ -247,7 +258,7 @@ function Skills() {
             </div>
 
             <p style={{ color: "var(--color-text-muted)", fontSize: "1.15rem", maxWidth: 540, margin: "0 auto" }}>
-              3+ years shipping intelligent systems. Every tool below has been battle-tested in real client projects.
+              Agentic AI, RAG, cloud, and full-stack systems demonstrated through live projects and industry experience.
             </p>
           </div>
         </RevealSection>
@@ -257,7 +268,7 @@ function Skills() {
           <div className="grid grid-cols-3 gap-3 sm:gap-6 mb-16 max-w-2xl mx-auto">
             {[
               { value: `${allSkills.length}+`, label: "Technologies" },
-              { value: "3+", label: "Years Experience" },
+              { value: "2026", label: "Agentic AI Role" },
               { value: "15+", label: "Live Projects" },
             ].map((stat, i) => (
               <div key={i} style={{

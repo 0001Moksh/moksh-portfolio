@@ -19,6 +19,10 @@ function Counter({ to, suffix = "" }) {
   useEffect(() => {
     if (!inView) return;
     const end = parseInt(to);
+    if (end > 999) {
+      setVal(end);
+      return;
+    }
     const dur = 1600;
     const interval = Math.max(dur / end, 16);
     let cur = 0;
@@ -177,14 +181,14 @@ const STACK = [
 
 const STATS = [
   { num: "15", suffix: "+", label: "AI Apps Shipped", color: "#a855f7", glow: "rgba(168,85,247,0.4)" },
-  { num: "10", suffix: "+", label: "Projects Built", color: "#2dd4bf", glow: "rgba(45,212,191,0.35)" },
-  { num: "3", suffix: "+", label: "Years Experience", color: "#f472b6", glow: "rgba(244,114,182,0.35)" },
+  { num: "4", suffix: "+", label: "AI & ML Roles", color: "#2dd4bf", glow: "rgba(45,212,191,0.35)" },
+  { num: "3", suffix: "+", label: "Years of Experience", color: "#f472b6", glow: "rgba(244,114,182,0.35)" },
 ];
 
 const TIMELINE = [
   { year: "2023 – 2027", title: "B.Tech — AI & ML", sub: "DPG Institute of Technology & Management", icon: <FaGraduationCap />, color: "#a855f7" },
-  { year: "2023 – Now", title: "Technical Lead", sub: "Nexyug Tech", icon: <FaRocket />, color: "#2dd4bf" },
-  { year: "2024", title: "2nd Place — Best Project", sub: "College-level AI Competition", icon: <FaAward />, color: "#fbbf24" },
+  { year: "Jul 2026 – Present", title: "Agentic AI Developer", sub: "IIIOT Infotech", icon: <FaRocket />, color: "#2dd4bf" },
+  { year: "Jan – Oct 2025", title: "AI/ML Engineer", sub: "Nexyug Tech", icon: <FaBrain />, color: "#ec4899" },
 ];
 
 /* ══════════════════════════════════════════════════════════════════════════════
@@ -260,7 +264,7 @@ export default function About() {
           <motion.div variants={fade(0)} style={{ display: "inline-flex", alignItems: "center", gap: 12, marginBottom: "3.2rem" }}>
             <div style={{ height: 1, width: 40, background: "linear-gradient(90deg,transparent,#a855f7)" }} />
             <motion.p variants={fade(2)} style={{ fontFamily: "'DM Mono',monospace", fontSize: "0.85rem", color: "#ffffff", maxWidth: 440, margin: "0 auto" }}>
-              <TypeWriter strings={["Generative AI Engineer", "Full-Stack AI Engineer", "LLM Application Builder", "Agentic Systems Architect"]} />
+              <TypeWriter strings={["Agentic AI Developer", "Generative AI Engineer", "Multi-Agent Systems Builder", "Multimodal RAG Engineer"]} />
             </motion.p>
             <div style={{ height: 1, width: 40, background: "linear-gradient(90deg,#a855f7,transparent)" }} />
           </motion.div>
@@ -318,13 +322,13 @@ export default function About() {
 
               <p style={{ color: "#94a3b8", lineHeight: 1.9, fontSize: "0.975rem", marginBottom: "0.9rem", position: "relative" }}>
                 I'm an{" "}
-                <span style={{ background: "linear-gradient(90deg,#a855f7,#ec4899)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", backgroundClip: "text", fontWeight: 700 }}>Generative AI &amp; Full-Stack AI Engineer</span>
-                {" "}pursuing my B.Tech at DPG ITM (Batch 2027), obsessed with building intelligent systems, automation, and driving real-world impact.
+                <span style={{ background: "linear-gradient(90deg,#a855f7,#ec4899)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", backgroundClip: "text", fontWeight: 700 }}>Agentic AI &amp; Generative AI Engineer</span>
+                {" "}pursuing my B.Tech at DPG ITM (Batch 2027), designing intelligent systems, multi-agent workflows, and production-grade AI applications.
               </p>
 
               <p style={{ color: "#64748b", lineHeight: 1.85, fontSize: "0.95rem", position: "relative" }}>
                 Specialising in{" "}
-                <span style={{ color: "#2dd4bf", fontWeight: 600 }}>Generative AI</span>, LLM orchestration, RAG pipelines &amp; multi-agent architectures — with{" "}
+                <span style={{ color: "#2dd4bf", fontWeight: 600 }}>Agentic AI</span>, multimodal RAG, LangGraph orchestration &amp; Azure AI systems — with{" "}
                 <span style={{ color: "#fbbf24", fontWeight: 600 }}>15+ production AI apps</span>{" "}
                 shipped and hands-on experience leading technical teams. My mission is to bridge cutting-edge research with scalable web architectures to build solutions that{" "}
                 <em style={{ color: "#a855f7" }}>actually move the needle.</em>

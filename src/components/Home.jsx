@@ -88,7 +88,7 @@ function Home() {
                       muted
                       playsInline
                       preload="metadata"
-                      aria-label="Moksh Bhardwaj - Generative AI & Full-Stack AI Engineer"
+                      aria-label="Moksh Bhardwaj - Agentic AI and Generative AI Engineer"
                       transition={{repeat: Infinity, ease: "easeInOut" }}
                     />
                   </div>
@@ -98,7 +98,7 @@ function Home() {
                     className="absolute hidden sm:block -top-8 left-6 bg-zinc-900/90 backdrop-blur-xl px-4 py-2 rounded-xl border border-teal-400/40 text-teal-300 text-xs font-mono shadow-xl"
                     transition={{ duration: 3, repeat: Infinity }}
                   >
-                    STATUS: TRAINING ⚡
+                    STATUS: AGENT ACTIVE ⚡
                   </motion.div>
 
                   {/* ⚙️ API Call */}
@@ -106,7 +106,7 @@ function Home() {
                     className="absolute hidden sm:block -bottom-6 right-10 bg-zinc-900/90 backdrop-blur-xl px-4 py-2 rounded-xl border border-purple-400/40 text-purple-300 text-xs font-mono shadow-xl"
                     transition={{ duration: 4, repeat: Infinity }}
                   >
-                    End to End Project... 200 OK ✅
+                    Agent Workflow... 200 OK ✅
                   </motion.div>
 
                   {/* 📊 Model Stats */}
@@ -114,9 +114,9 @@ function Home() {
                     className="absolute hidden lg:block -left-12 bottom-16 w-44 bg-zinc-950/90 backdrop-blur-xl p-3 rounded-xl border border-teal-400/30 text-[10px] font-mono text-teal-300 shadow-xl"
                     transition={{ duration: 5, repeat: Infinity }}
                   >
-                    Epoch: 42 <br />
-                    Loss: 0.021 <br />
-                    Accuracy: 98.7%
+                    Agents: 4 <br />
+                    RAG: Active <br />
+                    Accuracy: Production
                   </motion.div>
 
                   {/* 🧬 Neural Tag */}
@@ -124,7 +124,7 @@ function Home() {
                     className="absolute hidden md:flex top-20 -left-10 bg-zinc-900/80 backdrop-blur-xl px-4 py-1.5 rounded-3xl border border-pink-400/30 text-pink-400 text-xs font-medium items-center gap-2 shadow-xl"
                     transition={{ duration: 4, repeat: Infinity }}
                   >
-                    🤖 Gen AI
+                    🤖 Agentic AI
                   </motion.div>
 
                   {/* 🧬 Neural Tag */}
@@ -132,7 +132,7 @@ function Home() {
                     className="absolute hidden md:flex top-20 -right-10 bg-zinc-900/80 backdrop-blur-xl px-4 py-1.5 rounded-3xl border border-pink-400/30 text-pink-400 text-xs font-medium items-center gap-2 shadow-xl"
                     transition={{ duration: 4, repeat: Infinity }}
                   >
-                    🧠 Neural Network
+                    🧠 Multi-Agent
                   </motion.div>
 
                   {/* ✨ Orbit Particles */}
@@ -170,20 +170,20 @@ function Home() {
               {/* Heading */}
               <h1 className="text-3xl md:text-5xl lg:text-[50px] font-extrabold tracking-tight leading-tight">
                 <span className="bg-gradient-to-r from-purple-400 via-pink-500 to-cyan-400 bg-clip-text text-transparent">
-                  Building Intelligent
+                  Building Agentic
                 </span>
                 <br />
                 <span className="text-white">
-                  Digital Experiences
+                  AI Systems
                 </span>
               </h1>
 
               {/* Subtext */}
               <p className="max-w-xl text-base md:text-lg text-gray-300 leading-relaxed">
-                I design and develop <span className="text-purple-400 md:text-lg font-semibold">AI-powered systems </span>
-                and scalable web applications using{" "}
-                <span className="text-cyan-400  md:text-lg font-semibold">Machine Learning</span>,{" "}
-                <span className="text-pink-400 md:text-lg font-semibold">Generative AI</span>, and{" "}
+                I design and deploy <span className="text-purple-400 md:text-lg font-semibold">production AI agents</span>,
+                multimodal RAG systems, and intelligent web applications using{" "}
+                <span className="text-cyan-400 md:text-lg font-semibold">LangGraph</span>,{" "}
+                <span className="text-pink-400 md:text-lg font-semibold">Azure AI</span>, and{" "}
                 <span className="text-teal-400 md:text-lg font-semibold">Modern Full Stack</span>.
                 <br />
                 Turning complex ideas into real-world products.
@@ -229,7 +229,7 @@ function Home() {
 
                 <div>
                   <p className="text-2xl sm:text-3xl font-bold text-white">3+</p>
-                  <p className="text-xs sm:text-base text-gray-400">Years Experience</p>
+                  <p className="text-xs sm:text-base text-gray-400">Years of Experience</p>
                 </div>
 
                 <div>

@@ -326,6 +326,51 @@ function Project() {
 
   const cardItem = [
     {
+      id: 20,
+      logo: Deva_BI,
+      image: Deva_BI,
+      name: "Enterprise SharePoint RAG",
+      category: "Enterprise AI & RAG",
+      overview: {
+        description:
+          "A multimodal enterprise RAG solution for conversational retrieval across SharePoint repositories, with document previews, source citations, ACL security, and role-based access.",
+        features: [
+          "Multimodal retrieval across PDF, Word, PPT, and image resources",
+          "React, Vite, and TypeScript chat interface with conversation history",
+          "Document and image previews with source citations and resource mapping",
+          "Azure AI Document Intelligence layout extraction",
+          "Azure AI Search with vector and semantic retrieval",
+          "SharePoint ACL enforcement and Azure RBAC",
+        ],
+        techStack: [
+          "React.js", "Vite", "TypeScript", "Python", "FastAPI",
+          "Azure OpenAI", "Azure AI Search", "Document Intelligence", "Azure Blob Storage",
+        ],
+      },
+    },
+    {
+      id: 21,
+      logo: ai_interviewer,
+      image: ai_interviewer,
+      name: "Moto Service Hub",
+      category: "Platform & Operations",
+      overview: {
+        description:
+          "An end-to-end vehicle service booking platform for customers, shop owners, workers, and administrators with scheduling, verification, approvals, and digital invoicing.",
+        features: [
+          "Customer, shop owner, worker, and platform admin workflows",
+          "Shop onboarding and OTP verification",
+          "Dynamic worker scheduling with skills, shifts, bays, and capacity",
+          "GPS arrival verification and job approval flows",
+          "Digital invoicing and complete service history",
+        ],
+        techStack: [
+          "React", "Next.js", "FastAPI", "PostgreSQL",
+          "GPS Services", "JWT", "REST APIs",
+        ],
+      },
+    },
+    {
       id: 18,
       logo: Deva_BI,
       image: Deva_BI,

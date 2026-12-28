@@ -144,12 +144,21 @@ export default function Certificates() {
                   className="group overflow-hidden rounded-3xl border border-white/10 bg-white/5 shadow-[0_20px_80px_rgba(0,0,0,0.35)] backdrop-blur-xl"
                 >
                   <div className="relative aspect-[4/3] overflow-hidden bg-gradient-to-br from-white/5 to-white/0">
-                    <img
-                      src={`/certificates/${certificate.file}`}
-                      alt={certificate.title}
-                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
-                      loading="lazy"
-                    />
+                    {certificate.file.toLowerCase().endsWith(".pdf") ? (
+                      <iframe
+                        src={`/certificates/${certificate.file}#toolbar=0&navpanes=0&view=FitH`}
+                        title={certificate.title}
+                        className="h-full w-full border-0"
+                        loading="lazy"
+                      />
+                    ) : (
+                      <img
+                        src={`/certificates/${certificate.file}`}
+                        alt={certificate.title}
+                        className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                        loading="lazy"
+                      />
+                    )}
                     <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent" />
 
                     <div className="absolute left-4 top-4 inline-flex items-center gap-2 rounded-full border border-white/10 bg-black/35 px-3 py-1 text-[11px] uppercase tracking-[0.25em] text-white/80 backdrop-blur-md">
